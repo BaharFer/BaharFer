@@ -106,9 +106,13 @@ React · JavaScript · Vite
 
 ---
 
-📊 GitHub Stats
+📊 GitHub Activity
 
-<div align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=BaharFer&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BaharFer&layout=compact&theme=tokyonight&hide_border=true"/></div><br/><div align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=BaharFer&theme=tokyonight&hide_border=true"/></div>---
+<div align="center"><a href="https://github.com/BaharFer">
+  <img src="https://github-readme-stats.vercel.app/api?username=BaharFer&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="165"/>
+</a><a href="https://github.com/BaharFer">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BaharFer&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165"/>
+</a></div><br/><div align="center"><img src="https://streak-stats.demolab.com?user=BaharFer&theme=tokyonight&hide_border=true" alt="BaharFer GitHub Streak"/></div>---
 
 🐍 Contribution Activity
 
@@ -116,11 +120,11 @@ React · JavaScript · Vite
 
 🌱 Currently
 
-Learning → Next.js
+Learning  → Next.js
 Improving → TypeScript & React
-Building → Modern frontend projects
+Building  → Modern frontend projects
 Exploring → Better UI/UX & animations
-Goal → Become a stronger professional Frontend Developer
+Goal      → Become a stronger professional Frontend Developer
 
 ---
 
