@@ -10,7 +10,7 @@ Building clean, responsive and interactive web experiences with modern frontend 
 <a href="https://baharferdosi.ir">
   <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
-<a href="https://www.linkedin.com/in/bahar-ferdosi">
+<a href="https://www.linkedin.com/in/bahar-ferdosi22">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a><br/><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,16,20,24&height=120&section=header"/></div>👋 About Me
 
@@ -106,18 +106,6 @@ React · JavaScript · Vite
 
 ---
 
-📊 GitHub Activity
-
-<div align="center"><a href="https://github.com/BaharFer">
-  <img src="https://github-readme-stats.vercel.app/api?username=BaharFer&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="165"/>
-</a><a href="https://github.com/BaharFer">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BaharFer&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165"/>
-</a></div><br/><div align="center"><img src="https://streak-stats.demolab.com?user=BaharFer&theme=tokyonight&hide_border=true" alt="BaharFer GitHub Streak"/></div>---
-
-🐍 Contribution Activity
-
-<div align="center"><img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/></div>---
-
 🌱 Currently
 
 Learning  → Next.js
@@ -132,8 +120,8 @@ Goal      → Become a stronger professional Frontend Developer
 
 <div align="center"><a href="https://baharferdosi.ir">
 <img src="https://img.shields.io/badge/Portfolio-BaharFerdosi.ir-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a><a href="https://www.linkedin.com/in/bahar-ferdosi">
-<img src="https://img.shields.io/badge/LinkedIn-Bahar%20Ferdowsi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a><a href="https://www.linkedin.com/in/bahar-ferdosi22">
+<img src="https://img.shields.io/badge/LinkedIn-Bahar%20Ferdosi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a><a href="mailto:b.ferdosi.1386@gmail.com">
 <img src="https://img.shields.io/badge/Email-b.ferdosi.1386%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a></div><br/><div align="center">✦ Thanks for visiting my profile ✦
