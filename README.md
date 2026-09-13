@@ -1,138 +1,249 @@
-# ✦ Bahar Ferdowsi
+<div align="center">
 
-### Frontend Developer · UI Enthusiast · Creative Coder
+```text
+┌──────────────────────────────────────────────────────────────┐
+│                                                              │
+│   ██████╗  █████╗ ██╗  ██╗ █████╗ ██████╗                  │
+│   ██╔══██╗██╔══██╗██║  ██║██╔══██╗██╔══██╗                 │
+│   ██████╔╝███████║███████║███████║██████╔╝                 │
+│   ██╔══██╗██╔══██║██╔══██║██╔══██║██╔══██╗                 │
+│   ██████╔╝██║  ██║██║  ██║██║  ██║██║  ██║                 │
+│   ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝                 │
+│                                                              │
+│              Frontend Developer · React Developer             │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+```
 
-I build modern, responsive and interactive web experiences with a strong focus on clean UI, usability and performance.
+### `~/BaharFer`
 
+```bash
+$ whoami
 
-\
+Bahar Ferdosi
+
+$ role
+
+Frontend Developer
+
+$ focus
+
+React · TypeScript · Modern UI · Web Performance
+
+$ currently
+
+Learning Next.js
+Building real-world projects
+Improving frontend architecture
+
+$ mindset
+
+Build → Learn → Improve → Repeat
+```
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-baharferdosi.ir-black?style=flat-square\&logo=googlechrome\&logoColor=white)](https://baharferdosi.ir)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bahar_Ferdosi-black?style=flat-square\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/bahar-ferdosi22/)
+[![GitHub](https://img.shields.io/badge/GitHub-BaharFer-black?style=flat-square\&logo=github\&logoColor=white)](https://github.com/BaharFer)
+
+</div>
 
 ---
 
-## 👩🏻‍💻 About Me
+## `$ cat about-me.txt`
 
-* 💻 Frontend Developer focused on building modern web experiences
-* ⚛️ React & TypeScript enthusiast
-* 🎨 UI/UX focused with an eye for detail
-* 📱 Responsive Web Design
-* 🚀 Always learning, building and improving
+```text
+I'm Bahar — a frontend developer who enjoys turning ideas
+into clean, responsive and interactive web experiences.
 
-I started my journey with HTML, CSS, JavaScript and WordPress, then moved deeper into React, TypeScript and modern frontend development.
+My journey started with HTML, CSS and JavaScript,
+then moved into React, TypeScript and modern frontend tools.
 
-Currently improving my React architecture, TypeScript skills and learning Next.js.
+I care about:
+→ Clean UI
+→ Responsive experiences
+→ Performance
+→ Maintainable code
+→ Continuous learning
+```
 
 ---
 
-## 🛠️ Tech Stack
+## `$ tech --list`
 
 ### Frontend
 
+```text
+HTML5
+CSS3
+JavaScript
+TypeScript
+React
+Tailwind CSS
+Vite
+```
 
+### UI & Motion
 
+```text
+Framer Motion
+GSAP
+Responsive Design
+UI / UX
+```
 
+### Tools
 
-
-\
-
-### UI & Animation
-
-
-\
-
-### Tools & CMS
-
-
-
-\
+```text
+Git
+GitHub
+VS Code
+WordPress
+Elementor
+```
 
 ### Currently Learning
 
----
-
-## 🚀 Featured Projects
-
-### 🛍️ LuxShop — Full-Stack E-Commerce Store
-
-A full-stack e-commerce platform with product management, authentication, inventory, orders and an admin dashboard, built with a modern React frontend and Node.js backend.
-
-**React · JavaScript · Node.js · Express.js · PostgreSQL**
-
-[🌐 Live Demo](https://store.baharferdosi.ir/) · [📦 Repository](https://github.com/BaharFer/luxshop-fullstack-production)
+```text
+Next.js
+Advanced React Architecture
+```
 
 ---
 
-### 🏋🏻 Pulse — Fitness Landing Page
+## `$ ls ~/projects`
 
-A modern fitness website focused on responsive design, smooth animations and an engaging user experience.
+### `01` — LuxShop
 
-**React · TypeScript · Tailwind CSS · Framer Motion · Vite**
+**Full-Stack E-Commerce Store**
 
-[🌐 Live Demo](https://baharfer.github.io/fitness-website/) · [📦 Repository](https://github.com/BaharFer/fitness-website)
+```text
+A full-stack e-commerce platform with product management,
+authentication, inventory, orders and an admin dashboard.
 
----
+React · JavaScript · Node.js · Express.js · PostgreSQL
+```
 
-### ☁️ SkyCast — Weather App
-
-A responsive weather application with search, geolocation, forecast data, history and theme switching.
-
-**React · JavaScript · Vite · Weather API**
-
-[🌐 Live Demo](https://baharfer.github.io/Skycast-Weather/) · [📦 Repository](https://github.com/BaharFer/Skycast-Weather)
+[Live Demo](https://store.baharferdosi.ir/) · [Repository](https://github.com/BaharFer/luxshop-fullstack-production)
 
 ---
 
-### 👗 Velora — Fashion E-Commerce
+### `02` — Pulse
 
-A modern fashion e-commerce interface focused on visual design, smooth interactions and responsive layouts.
+**Fitness Landing Page**
 
-**React · Vite · Tailwind CSS · Framer Motion · GSAP**
+```text
+A modern fitness website focused on responsive design,
+smooth animations and an engaging user experience.
 
-[🌐 Live Demo](https://baharfer.github.io/Velora-Shop/) · [📦 Repository](https://github.com/BaharFer/Velora-Shop)
+React · TypeScript · Tailwind CSS · Framer Motion · Vite
+```
 
----
-
-### 🌐 Personal Portfolio
-
-My personal portfolio website showcasing my projects, frontend development work and web design experience.
-
-**React · TypeScript · Vite · Tailwind CSS**
-
-[🌐 Visit Portfolio](https://baharferdosi.ir/) · [📦 Repository](https://github.com/BaharFer/BaharFer)
+[Live Demo](https://baharfer.github.io/fitness-website/) · [Repository](https://github.com/BaharFer/fitness-website)
 
 ---
 
-### ✅ TaskFlow
+### `03` — SkyCast
 
-A clean and responsive task management application built with React and JavaScript.
+**Weather Application**
 
-**React · JavaScript · Vite**
+```text
+A responsive weather application with forecast data,
+search, geolocation, history and theme switching.
 
-[🌐 Live Demo](https://react-taskflow-app.b-ferdosi-1386.workers.dev/) · [📦 Repository](https://github.com/BaharFer/react-taskflow-app)
+React · JavaScript · Vite · Weather API
+```
 
-## 💡 What I Enjoy Building
-
-* ✨ Modern & interactive user interfaces
-* 📱 Responsive websites
-* ⚛️ React applications
-* 🛍️ E-commerce experiences
-* 🎨 Clean and thoughtful UI
-* ⚡ Fast & performant web experiences
+[Live Demo](https://baharfer.github.io/Skycast-Weather/) · [Repository](https://github.com/BaharFer/Skycast-Weather)
 
 ---
 
-## 🌱 Currently
+### `04` — Velora
 
-* Deepening my React & TypeScript knowledge
-* Learning Next.js
-* Exploring better frontend architecture
-* Building real-world projects
-* Improving performance & accessibility
+**Fashion E-Commerce Interface**
+
+```text
+A modern fashion e-commerce experience focused on
+visual design, smooth interactions and responsive layouts.
+
+React · Vite · Tailwind CSS · Framer Motion · GSAP
+```
+
+[Live Demo](https://baharfer.github.io/Velora-Shop/) · [Repository](https://github.com/BaharFer/Velora-Shop)
 
 ---
 
-## 🤝 Connect With Me
+### `05` — Personal Portfolio
 
-I'm always interested in learning, collaborating and building interesting things together.
+**My personal website**
 
+```text
+A personal portfolio showcasing my frontend projects,
+web development work and design-focused experiences.
 
-\
+React · TypeScript · Vite · Tailwind CSS
+```
+
+[Visit Portfolio](https://baharferdosi.ir/) · [Repository](https://github.com/BaharFer/BaharFer)
+
+---
+
+### `06` — TaskFlow
+
+**Task Management App**
+
+```text
+A clean and responsive task management application
+built with React and JavaScript.
+
+React · JavaScript · Vite
+```
+
+[Live Demo](https://react-taskflow-app.b-ferdosi-1386.workers.dev/) · [Repository](https://github.com/BaharFer/react-taskflow-app)
+
+---
+
+## `$ git log --oneline`
+
+```text
+learning React architecture
+improving TypeScript
+exploring Next.js
+building real-world projects
+optimizing performance
+designing better interfaces
+```
+
+---
+
+## `$ cat philosophy.txt`
+
+> Build things that are useful.
+> Keep the UI thoughtful.
+> Keep the code clean.
+> Keep learning.
+
+---
+
+## `$ ./connect.sh`
+
+```text
+Want to talk about frontend development,
+React, web design or interesting projects?
+
+Let's connect.
+```
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-baharferdosi.ir-black?style=for-the-badge)](https://baharferdosi.ir)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bahar_Ferdosi-black?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/bahar-ferdosi22/)
+[![GitHub](https://img.shields.io/badge/GitHub-BaharFer-black?style=for-the-badge\&logo=github)](https://github.com/BaharFer)
+
+```text
+────────────────────────────────────────────
+       Built with curiosity & code
+                    — Bahar
+────────────────────────────────────────────
+```
+
+</div>
