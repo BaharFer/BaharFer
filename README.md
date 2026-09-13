@@ -1,129 +1,138 @@
-<div align="center">✦ Bahar Ferdowsi
+# ✦ Bahar Ferdowsi
 
-Frontend Developer · UI Enthusiast · Creative Coder
+### Frontend Developer · UI Enthusiast · Creative Coder
 
-Building clean, responsive and interactive web experiences with modern frontend technologies.
+I build modern, responsive and interactive web experiences with a strong focus on clean UI, usability and performance.
 
-<a href="https://github.com/BaharFer">
-  <img src="https://img.shields.io/badge/GitHub-BaharFer-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://baharferdosi.ir">
-  <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/bahar-ferdosi22">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a><br/><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,16,20,24&height=120&section=header"/></div>👋 About Me
 
-Bahar.dev
-──────────────
-Frontend Developer
-React + TypeScript
-UI / UX focused
-Responsive Web Design
-Always learning & building
-
-I'm a Frontend Developer who enjoys turning ideas and designs into modern, responsive and interactive web experiences.
-
-I started with HTML, CSS, JavaScript and WordPress, and gradually moved into modern frontend development with React, TypeScript and Tailwind CSS.
-
-Currently, I'm focusing on improving my React architecture, TypeScript skills and learning Next.js.
+\
 
 ---
 
-⚡ Tech Stack
+## 👩🏻‍💻 About Me
 
-Frontend
+* 💻 Frontend Developer focused on building modern web experiences
+* ⚛️ React & TypeScript enthusiast
+* 🎨 UI/UX focused with an eye for detail
+* 📱 Responsive Web Design
+* 🚀 Always learning, building and improving
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite,figma"/>
-</p>Motion & UI
+I started my journey with HTML, CSS, JavaScript and WordPress, then moved deeper into React, TypeScript and modern frontend development.
 
-<p>
-<img src="https://skillicons.dev/icons?i=framer"/>
-</p>CMS & Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=wordpress,git,github,vscode"/>
-</p>Currently Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=nextjs"/>
-</p>---
-
-🚀 Featured Projects
-
-🏋️ Pulse — Fitness Landing Page
-
-A premium fitness landing page built with modern frontend technologies, focused on smooth animations, responsive layouts and polished UI.
-
-React · TypeScript · Tailwind CSS · Framer Motion · Vite
-
-<a href="https://baharfer.github.io/fitness-website/">Live Demo</a> ·
-<a href="https://github.com/BaharFer/fitness-website">Repository</a>
+Currently improving my React architecture, TypeScript skills and learning Next.js.
 
 ---
 
-☁️ SkyCast — Weather App
+## 🛠️ Tech Stack
 
-A modern weather application providing real-time weather information, city search, geolocation support, search history and a 5-day forecast.
+### Frontend
 
-React · Vite · API · JavaScript
 
-<a href="https://github.com/BaharFer/Skycast-Weather">Repository</a>
 
----
 
-👗 Velora — Fashion E-Commerce
 
-A modern fashion e-commerce interface built with React, focusing on product presentation, responsive design and a clean shopping experience.
 
-React · Vite · UI Design
+\
 
-<a href="https://github.com/BaharFer/Velora-Shop">Repository</a>
+### UI & Animation
 
----
 
-✅ TaskFlow
+\
 
-A React-based task management application created to practice component architecture, state management and interactive UI development.
+### Tools & CMS
 
-React · JavaScript · Vite
 
-<a href="https://github.com/BaharFer/react-taskflow-app">Repository</a>
+
+\
+
+### Currently Learning
 
 ---
 
-💡 What I Enjoy Building
+## 🚀 Featured Projects
 
-▸ Responsive Websites
-▸ Modern Landing Pages
-▸ React Applications
-▸ Interactive UI
-▸ E-Commerce Interfaces
-▸ Dashboard Experiences
-▸ WordPress Websites
-▸ Clean & Maintainable Frontend Code
+### 🛍️ LuxShop — Full-Stack E-Commerce Store
 
----
+A full-stack e-commerce platform with product management, authentication, inventory, orders and an admin dashboard, built with a modern React frontend and Node.js backend.
 
-🌱 Currently
+**React · JavaScript · Node.js · Express.js · PostgreSQL**
 
-Learning  → Next.js
-Improving → TypeScript & React
-Building  → Modern frontend projects
-Exploring → Better UI/UX & animations
-Goal      → Become a stronger professional Frontend Developer
+[🌐 Live Demo](https://store.baharferdosi.ir/) · [📦 Repository](https://github.com/BaharFer/luxshop-fullstack-production)
 
 ---
 
-🤝 Let's Connect
+### 🏋🏻 Pulse — Fitness Landing Page
 
-<div align="center"><a href="https://baharferdosi.ir">
-<img src="https://img.shields.io/badge/Portfolio-BaharFerdosi.ir-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a><a href="https://www.linkedin.com/in/bahar-ferdosi22">
-<img src="https://img.shields.io/badge/LinkedIn-Bahar%20Ferdosi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a><a href="mailto:b.ferdosi.1386@gmail.com">
-<img src="https://img.shields.io/badge/Email-b.ferdosi.1386%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a></div><br/><div align="center">✦ Thanks for visiting my profile ✦
+A modern fitness website focused on responsive design, smooth animations and an engaging user experience.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,16,20,24&height=100&section=footer"/></div>
+**React · TypeScript · Tailwind CSS · Framer Motion · Vite**
+
+[🌐 Live Demo](https://baharfer.github.io/fitness-website/) · [📦 Repository](https://github.com/BaharFer/fitness-website)
+
+---
+
+### ☁️ SkyCast — Weather App
+
+A responsive weather application with search, geolocation, forecast data, history and theme switching.
+
+**React · JavaScript · Vite · Weather API**
+
+[🌐 Live Demo](https://baharfer.github.io/Skycast-Weather/) · [📦 Repository](https://github.com/BaharFer/Skycast-Weather)
+
+---
+
+### 👗 Velora — Fashion E-Commerce
+
+A modern fashion e-commerce interface focused on visual design, smooth interactions and responsive layouts.
+
+**React · Vite · Tailwind CSS · Framer Motion · GSAP**
+
+[🌐 Live Demo](https://baharfer.github.io/Velora-Shop/) · [📦 Repository](https://github.com/BaharFer/Velora-Shop)
+
+---
+
+### 🌐 Personal Portfolio
+
+My personal portfolio website showcasing my projects, frontend development work and web design experience.
+
+**React · TypeScript · Vite · Tailwind CSS**
+
+[🌐 Visit Portfolio](https://baharferdosi.ir/) · [📦 Repository](https://github.com/BaharFer/BaharFer)
+
+---
+
+### ✅ TaskFlow
+
+A clean and responsive task management application built with React and JavaScript.
+
+**React · JavaScript · Vite**
+
+[🌐 Live Demo](https://react-taskflow-app.b-ferdosi-1386.workers.dev/) · [📦 Repository](https://github.com/BaharFer/react-taskflow-app)
+
+## 💡 What I Enjoy Building
+
+* ✨ Modern & interactive user interfaces
+* 📱 Responsive websites
+* ⚛️ React applications
+* 🛍️ E-commerce experiences
+* 🎨 Clean and thoughtful UI
+* ⚡ Fast & performant web experiences
+
+---
+
+## 🌱 Currently
+
+* Deepening my React & TypeScript knowledge
+* Learning Next.js
+* Exploring better frontend architecture
+* Building real-world projects
+* Improving performance & accessibility
+
+---
+
+## 🤝 Connect With Me
+
+I'm always interested in learning, collaborating and building interesting things together.
+
+
+\
