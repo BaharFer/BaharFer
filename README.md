@@ -1,6 +1,6 @@
 <div align="center">
 
-```text
+~~~text
 ┌──────────────────────────────────────────────────────────────┐
 │                                                              │
 │   ██████╗  █████╗ ██╗  ██╗ █████╗ ██████╗                  │
@@ -10,240 +10,229 @@
 │   ██████╔╝██║  ██║██║  ██║██║  ██║██║  ██║                 │
 │   ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝                 │
 │                                                              │
-│              Frontend Developer · React Developer             │
+│                  AI Application Engineer                     │
+│          AI-Powered Applications · Agents · Automation       │
 │                                                              │
 └──────────────────────────────────────────────────────────────┘
-```
+~~~
 
-### `~/BaharFer`
+### ~/BaharFer
 
-```bash
+~~~bash
 $ whoami
-
 Bahar Ferdosi
 
 $ role
-
-Frontend Developer
+AI Application Engineer
 
 $ focus
+Python · LLM Applications · AI Agents · Business Automation
 
-React · TypeScript · Modern UI · Web Performance
+$ building
+Practical AI tools that solve real business problems
 
-$ currently
+$ exploring
+RAG · AI Evaluation · Agent Workflows · Reliable LLM Systems
 
-Learning Next.js
-Building real-world projects
-Improving frontend architecture
+$ background
+React · TypeScript · Full-Stack Web Development
 
 $ mindset
+Build → Evaluate → Improve → Repeat
+~~~
 
-Build → Learn → Improve → Repeat
-```
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-baharferdosi.ir-black?style=flat-square\&logo=googlechrome\&logoColor=white)](https://baharferdosi.ir)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bahar_Ferdosi-black?style=flat-square\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/bahar-ferdosi22/)
-[![GitHub](https://img.shields.io/badge/GitHub-BaharFer-black?style=flat-square\&logo=github\&logoColor=white)](https://github.com/BaharFer)
+[![Portfolio](https://img.shields.io/badge/Portfolio-baharferdosi.ir-black?style=flat-square&logo=googlechrome&logoColor=white)](https://baharferdosi.ir)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bahar_Ferdosi-black?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bahar-ferdosi22/)
+[![GitHub](https://img.shields.io/badge/GitHub-BaharFer-black?style=flat-square&logo=github&logoColor=white)](https://github.com/BaharFer)
 
 </div>
 
 ---
 
-## `$ cat about-me.txt`
+## $ cat about-me.txt
 
-```text
-I'm Bahar — a frontend developer who enjoys turning ideas
-into clean, responsive and interactive web experiences.
+I'm Bahar — an AI Application Engineer in the making, focused on building useful AI-powered applications, intelligent agents and workflow automations.
 
-My journey started with HTML, CSS and JavaScript,
-then moved into React, TypeScript and modern frontend tools.
+I enjoy taking practical business problems and turning them into software: from Python applications and LLM-powered features to systems that connect models, data and real-world workflows.
 
-I care about:
-→ Clean UI
-→ Responsive experiences
-→ Performance
-→ Maintainable code
-→ Continuous learning
-```
+My background in frontend and full-stack development helps me think beyond the model itself — usability, APIs, data, reliability and the complete product experience all matter.
+
+**What I care about:**
+- Building AI that solves real problems, not demos for the sake of demos
+- Reliable outputs, evaluation and reducing hallucinations
+- Secure integrations and maintainable application architecture
+- Clear user experiences and thoughtful product design
+- Learning by shipping projects
 
 ---
 
-## `$ tech --list`
+## $ tech --list
 
-### Frontend
+### AI & Backend
 
-```text
-HTML5
-CSS3
-JavaScript
-TypeScript
-React
+~~~text
+Python
+LLM APIs
+Prompt Design
+API Integration
+FastAPI — currently exploring
+PostgreSQL — currently exploring
+~~~
+
+### AI Engineering — Current Focus
+
+~~~text
+LLM Application Development
+AI Agents & Tool Calling
+RAG — Retrieval-Augmented Generation
+AI Evaluation & Reliability
+Human-in-the-Loop Workflows
+Business Process Automation
+~~~
+
+### Frontend & Full-Stack
+
+~~~text
+JavaScript · TypeScript
+React · Next.js
+HTML5 · CSS3
 Tailwind CSS
-Vite
-```
+Node.js · Express.js
+~~~
 
-### UI & Motion
+### UI, Motion & Tools
 
-```text
-Framer Motion
-GSAP
-Responsive Design
-UI / UX
-```
-
-### Tools
-
-```text
-Git
-GitHub
-VS Code
-WordPress
-Elementor
-```
-
-### Currently Learning
-
-```text
-Next.js
-Advanced React Architecture
-```
+~~~text
+Framer Motion · GSAP
+Git · GitHub · VS Code
+Vite · WordPress · Elementor
+~~~
 
 ---
 
-## `$ ls ~/projects`
+## $ ls ~/projects
 
-### `01` — LuxShop
+### 01 — Tarazno
 
-**Full-Stack E-Commerce Store**
+**AI-Powered Business Assistant · In Progress**
 
-```text
-A full-stack e-commerce platform with product management,
-authentication, inventory, orders and an admin dashboard.
+A practical project exploring how AI can support business workflows, answer questions about business data and assist with everyday operations. The project is evolving from a Python application into an AI-powered assistant.
 
-React · JavaScript · Node.js · Express.js · PostgreSQL
-```
+~~~text
+Python · LLM APIs · AI Application Engineering
+RAG · Evaluation · Tool Calling — planned / in progress
+~~~
+
+### 02 — LuxShop
+
+**Full-Stack E-Commerce Platform**
+
+A full-stack store with product management, authentication, inventory, orders and an admin dashboard.
+
+~~~text
+React · JavaScript · Node.js · Express.js · PostgreSQL · Prisma
+~~~
 
 [Live Demo](https://store.baharferdosi.ir/) · [Repository](https://github.com/BaharFer/luxshop-fullstack-production)
 
 ---
 
-### `02` — Pulse
+### 03 — Pulse
 
 **Fitness Landing Page**
 
-```text
-A modern fitness website focused on responsive design,
-smooth animations and an engaging user experience.
+A responsive fitness website focused on clean layouts, smooth motion and a polished user experience.
 
+~~~text
 React · TypeScript · Tailwind CSS · Framer Motion · Vite
-```
+~~~
 
 [Live Demo](https://baharfer.github.io/fitness-website/) · [Repository](https://github.com/BaharFer/fitness-website)
 
 ---
 
-### `03` — SkyCast
+### 04 — SkyCast
 
 **Weather Application**
 
-```text
-A responsive weather application with forecast data,
-search, geolocation, history and theme switching.
+A responsive weather app featuring forecast data, search, geolocation, history and theme switching.
 
+~~~text
 React · JavaScript · Vite · Weather API
-```
+~~~
 
 [Live Demo](https://baharfer.github.io/Skycast-Weather/) · [Repository](https://github.com/BaharFer/Skycast-Weather)
 
 ---
 
-### `04` — Velora
+### 05 — Velora
 
 **Fashion E-Commerce Interface**
 
-```text
-A modern fashion e-commerce experience focused on
-visual design, smooth interactions and responsive layouts.
+A fashion e-commerce concept focused on visual design, responsive layouts and interactive details.
 
+~~~text
 React · Vite · Tailwind CSS · Framer Motion · GSAP
-```
+~~~
 
 [Live Demo](https://baharfer.github.io/Velora-Shop/) · [Repository](https://github.com/BaharFer/Velora-Shop)
 
 ---
 
-### `05` — Personal Portfolio
+### 06 — Personal Portfolio
 
-**My personal website**
+**My Personal Website**
 
-```text
-A personal portfolio showcasing my frontend projects,
-web development work and design-focused experiences.
+A portfolio showcasing selected development projects and web experiences.
 
+~~~text
 React · TypeScript · Vite · Tailwind CSS
-```
+~~~
 
 [Visit Portfolio](https://baharferdosi.ir/) · [Repository](https://github.com/BaharFer/BaharFer)
 
 ---
 
-### `06` — TaskFlow
+## $ git log --oneline
 
-**Task Management App**
-
-```text
-A clean and responsive task management application
-built with React and JavaScript.
-
-React · JavaScript · Vite
-```
-
-[Live Demo](https://react-taskflow-app.b-ferdosi-1386.workers.dev/) · [Repository](https://github.com/BaharFer/react-taskflow-app)
+~~~text
+building practical AI applications
+exploring LLMs and agent workflows
+learning RAG and retrieval systems
+focusing on evaluation and reliability
+connecting software with real business needs
+bringing frontend experience into AI products
+~~~
 
 ---
 
-## `$ git log --oneline`
+## $ cat philosophy.txt
 
-```text
-learning React architecture
-improving TypeScript
-exploring Next.js
-building real-world projects
-optimizing performance
-designing better interfaces
-```
+> Build useful things.  
+> Make AI reliable.  
+> Keep the experience human.  
+> Measure what matters.  
+> Keep learning by building.
 
 ---
 
-## `$ cat philosophy.txt`
+## $ ./connect.sh
 
-> Build things that are useful.
-> Keep the UI thoughtful.
-> Keep the code clean.
-> Keep learning.
+Interested in AI applications, intelligent agents, business automation or building useful software?
 
----
-
-## `$ ./connect.sh`
-
-```text
-Want to talk about frontend development,
-React, web design or interesting projects?
-
-Let's connect.
-```
+[Let's connect on LinkedIn](https://www.linkedin.com/in/bahar-ferdosi22/) · [Visit my portfolio](https://baharferdosi.ir/)
 
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-baharferdosi.ir-black?style=for-the-badge)](https://baharferdosi.ir)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bahar_Ferdosi-black?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/bahar-ferdosi22/)
-[![GitHub](https://img.shields.io/badge/GitHub-BaharFer-black?style=for-the-badge\&logo=github)](https://github.com/BaharFer)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bahar_Ferdosi-black?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/bahar-ferdosi22/)
+[![GitHub](https://img.shields.io/badge/GitHub-BaharFer-black?style=for-the-badge&logo=github)](https://github.com/BaharFer)
 
-```text
+~~~text
 ────────────────────────────────────────────
-       Built with curiosity & code
+        Built with curiosity & code
                     — Bahar
 ────────────────────────────────────────────
-```
+~~~
 
 </div>
