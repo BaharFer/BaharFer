@@ -10,7 +10,7 @@
 │   ██████╔╝██║  ██║██║  ██║██║  ██║██║  ██║                 │
 │   ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝                 │
 │                                                              │
-│                  AI Application Engineer                     │
+│                  AI Engineer                     │
 │          AI-Powered Applications · Agents · Automation       │
 │                                                              │
 └──────────────────────────────────────────────────────────────┘
@@ -23,7 +23,7 @@ $ whoami
 Bahar Ferdosi
 
 $ role
-AI Application Engineer
+AI Engineer
 
 $ focus
 Python · LLM Applications · AI Agents · Business Automation
@@ -51,7 +51,7 @@ Build → Evaluate → Improve → Repeat
 
 ## $ cat about-me.txt
 
-I'm Bahar — an AI Application Engineer in the making, focused on building useful AI-powered applications, intelligent agents and workflow automations.
+I'm Bahar — an AI Engineer focused on building useful AI-powered applications, intelligent agents and workflow automations.
 
 I enjoy taking practical business problems and turning them into software: from Python applications and LLM-powered features to systems that connect models, data and real-world workflows.
 
@@ -119,7 +119,7 @@ Vite · WordPress · Elementor
 A practical project exploring how AI can support business workflows, answer questions about business data and assist with everyday operations. The project is evolving from a Python application into an AI-powered assistant.
 
 ~~~text
-Python · LLM APIs · AI Application Engineering
+Python · LLM APIs · AI Applicationsing
 RAG · Evaluation · Tool Calling — planned / in progress
 ~~~
 
